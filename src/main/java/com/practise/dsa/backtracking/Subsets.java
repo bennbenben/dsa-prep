@@ -45,6 +45,7 @@ public class Subsets {
     for (int i=index; i<nums.length; i++) {
       subset.add(nums[i]);
       this.dfsRecursiveForLoop(i+1, nums, subset);
+      subset.remove(subset.size()-1);
     }
   }
   
